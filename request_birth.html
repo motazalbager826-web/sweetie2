@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>شهادة ميلاد</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="site-header"><div class="header-inner container"><div class="brand">المنصة القومية للخدمات</div><nav class="nav"><a href="index.html">الرئيسية</a><a href="services.html">الخدمات</a></nav></div></header>
+<main class="container">
+  <div class="card">
+    <h2>نموذج: استخراج شهادة ميلاد</h2>
+    <form id="birthForm" onsubmit="return validateForm('birthForm');" method="POST" action="#">
+      <div class="row">
+        <div class="col">
+          <label>اسم المولود *</label><input type="text" name="child_name" required>
+          <label>النوع</label><select name="child_gender"><option>ذكر</option><option>أنثى</option></select>
+          <label>تاريخ الميلاد</label><input type="date" name="child_dob">
+        </div>
+        <div class="col">
+          <label>اسم الأب</label><input type="text" name="father_name">
+          <label>رقم هوية الأب</label><input type="text" name="father_nid">
+          <label>اسم الأم</label><input type="text" name="mother_name">
+        </div>
+      </div>
+      <label>رفع شهادة الزواج</label><input type="file" name="marriage_cert" disabled>
+      <button class="btn" type="submit">إرسال (ثابت)</button>
+    </form>
+  </div>
+</main>
+<footer class="site-footer">© 2025 المنصة القومية للخدمات</footer>
+<script src="script.js"></script>
+</body>
+</html>

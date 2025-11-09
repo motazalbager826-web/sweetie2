@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>طلب بطاقة شخصية</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="site-header"><div class="header-inner container"><div class="brand">المنصة القومية للخدمات</div><nav class="nav"><a href="index.html">الرئيسية</a><a href="services.html">الخدمات</a></nav></div></header>
+<main class="container">
+  <div class="card">
+    <h2>نموذج: إصدار بطاقة شخصية</h2>
+    <form id="idForm" onsubmit="return validateForm('idForm');" method="POST" action="#">
+      <label>الاسم الكامل *</label><input type="text" name="name" required>
+      <label>اسم الأم</label><input type="text" name="mother">
+      <label>تاريخ الميلاد</label><input type="date" name="dob">
+      <label>الولاية</label><input type="text" name="state">
+      <label>رفع صورة شخصية</label><input type="file" name="photo" disabled>
+      <button class="btn" type="submit">إرسال (ثابت)</button>
+    </form>
+  </div>
+</main>
+<footer class="site-footer">© 2025 المنصة القومية للخدمات</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>تسجيل</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="site-header"><div class="header-inner container"><div class="brand">المنصة القومية للخدمات</div><nav class="nav"><a href="index.html">الرئيسية</a><a href="services.html">الخدمات</a></nav></div></header>
+<main class="container">
+  <div class="card">
+    <h2>إنشاء حساب (نسخة عرض)</h2>
+    <form id="registerForm" onsubmit="return validateForm('registerForm');" method="POST" action="#">
+      <label>الاسم الكامل *</label><input type="text" name="name" required>
+      <label>البريد الإلكتروني *</label><input type="email" name="email" required>
+      <label>كلمة المرور *</label><input type="password" name="password" required>
+      <label>رقم الهاتف</label><input type="text" name="phone">
+      <button class="btn" type="submit">تسجيل</button>
+    </form>
+  </div>
+</main>
+<footer class="site-footer">© 2025 المنصة القومية للخدمات</footer>
+<script src="script.js"></script>
+</body>
+</html>

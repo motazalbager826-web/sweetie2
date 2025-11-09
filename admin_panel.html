@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>لوحة الإدارة</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="site-header"><div class="header-inner container"><div class="brand">المنصة القومية للخدمات — لوحة الإدارة</div><nav class="nav"><a href="index.html">الرئيسية</a><a href="services.html">الخدمات</a></nav></div></header>
+<main class="container">
+  <div class="card">
+    <h2>لوحة الإدارة (عرض فقط)</h2>
+    <div class="row">
+      <div class="col card">
+        <h3>إحصائيات</h3>
+        <p>المستخدمون: <strong>120</strong></p>
+        <p>الطلبات: <strong>350</strong></p>
+        <p>طلبات جديدة: <strong>12</strong></p>
+      </div>
+      <div class="col card">
+        <h3>إضافة خدمة (عرض)</h3>
+        <form onsubmit="return false;">
+          <label>اسم الخدمة</label><input type="text">
+          <label>slug</label><input type="text">
+          <label>وصف</label><textarea></textarea>
+          <button class="btn" onclick="showSuccess('محاكاة: تم إضافة الخدمة')">إضافة (محاكاة)</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>قائمة الطلبات (عرض)</h3>
+    <table class="table">
+      <thead><tr><th>#</th><th>المستخدم</th><th>الخدمة</th><th>الحالة</th><th>تاريخ</th><th>إجراءات</th></tr></thead>
+      <tbody>
+        <tr><td>101</td><td>محمد</td><td>جواز سفر</td><td>جديد</td><td>2025-11-09</td>
+          <td><a class="btn btn-ghost" href="request_view.html">عرض</a> <button class="btn" onclick="showSuccess('محاكاة: تم تحديث الحالة')">تحديث</button></td></tr>
+        <tr><td>99</td><td>علي</td><td>بطاقة شخصية</td><td>مكتمل</td><td>2025-10-22</td>
+          <td><a class="btn btn-ghost" href="request_view.html">عرض</a> <button class="btn" onclick="showSuccess('محاكاة: تم حذف الطلب')">حذف</button></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h3>إدارة المستخدمين (عرض)</h3>
+    <table class="table">
+      <thead><tr><th>#</th><th>الاسم</th><th>البريد</th><th>الدور</th><th>إجراءات</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Admin</td><td>admin@example.com</td><td>admin</td><td><button class="btn" onclick="showSuccess('محاكاة: تم تغيير الدور')">تغيير دور</button></td></tr>
+        <tr><td>5</td><td>أحمد</td><td>ahmed@example.com</td><td>citizen</td><td><button class="btn" onclick="showSuccess('محاكاة: تم حذف المستخدم')">حذف</button></td></tr>
+      </tbody>
+    </table>
+  </div>
+</main>
+<footer class="site-footer">© 2025 المنصة القومية للخدمات</footer>
+<script src="script.js"></script>
+</body>
+</html>
